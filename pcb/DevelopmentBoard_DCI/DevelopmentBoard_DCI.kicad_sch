@@ -9,7 +9,7 @@
 		(date "2026-11-16")
 		(rev "01")
 		(company "Autor: Javier Portugal")
-		(comment 1 "License: CERN-OHL-S-2.0")
+		(comment 1 "License: MIT")
 		(comment 2 "Proyecto Final : STM32 Development Board")
 		(comment 3 "FIUBA CESE")
 		(comment 4 "Diseño de Circuitos Impresos")

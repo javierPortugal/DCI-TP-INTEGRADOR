@@ -5621,8 +5621,8 @@
 		(uuid "22a06b0e-2bf8-4bd5-8f8f-d39c05f250e0")
 	)
 	(rectangle
-		(start 295.91 205.74)
-		(end 402.59 251.46)
+		(start 299.72 205.74)
+		(end 406.4 251.46)
 		(stroke
 			(width 0)
 			(type dash)

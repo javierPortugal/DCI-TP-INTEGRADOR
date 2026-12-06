@@ -8749,11 +8749,11 @@
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "faf55ea8-947e-4c6a-9d2a-d884b42e5e86")
-		(at 146.4875 77.95 180)
+		(at 146.25 77.2875 90)
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R2"
-			(at -1.5125 1.8 180)
+			(at 2.4875 1.25 180)
 			(layer "F.SilkS")
 			(uuid "ae3c1da7-0437-40e8-a8a2-d376c275da65")
 			(effects
@@ -8764,7 +8764,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.65 0)
+			(at 0 1.65 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b1a51986-d870-4b4b-836f-20f83cc3b889")
@@ -8776,7 +8776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b2bc9f4a-1356-4428-a8c5-caa55f705b23")
@@ -8787,7 +8787,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d88945bc-0709-4131-9760-c954cb6e70e7")
@@ -8798,7 +8798,7 @@
 			)
 		)
 		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9eeb0f86-9ab3-46c8-8991-c74a49dcf9d6")
@@ -8822,16 +8822,6 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.227064 0.735)
-			(end 0.227064 0.735)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "82982515-d7ed-40ac-bcdb-215ba9306180")
-		)
-		(fp_line
 			(start -0.227064 -0.735)
 			(end 0.227064 -0.735)
 			(stroke
@@ -8840,6 +8830,16 @@
 			)
 			(layer "F.SilkS")
 			(uuid "ee56e57f-a748-4ca1-8bc9-326ac4db6a1c")
+		)
+		(fp_line
+			(start -0.227064 0.735)
+			(end 0.227064 0.735)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "82982515-d7ed-40ac-bcdb-215ba9306180")
 		)
 		(fp_rect
 			(start -1.68 -0.95)
@@ -8864,7 +8864,7 @@
 			(uuid "478181a6-c0f2-4c28-8874-506956873e06")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 0)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "f1d7880a-b097-4c92-bc7c-156ec6cbc81c")
 			(effects
@@ -8875,7 +8875,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -0.9125 0 180)
+			(at -0.9125 0 90)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -8884,7 +8884,7 @@
 			(uuid "d491dd24-226c-4d02-91d7-733dbeb544e6")
 		)
 		(pad "2" smd roundrect
-			(at 0.9125 0 180)
+			(at 0.9125 0 90)
 			(size 1.025 1.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.243902)
@@ -12251,36 +12251,36 @@
 		(uuid "ec4ef846-76e1-46fe-bc5e-262a607baca8")
 	)
 	(segment
-		(start 144.3 70.8)
-		(end 142.645 70.8)
+		(start 146.25 72.75)
+		(end 146.25 76.375)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/BOOT0_SW")
-		(uuid "27d1fd2d-7395-46ab-93f4-11dc4a36f299")
+		(uuid "14377117-9756-45d0-acd1-751569852ab6")
 	)
 	(segment
 		(start 142.645 70.8)
-		(end 141.495 69.65)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "/BOOT0_SW")
-		(uuid "50f8a740-a19b-4e73-bdd6-e8592ae1c837")
-	)
-	(segment
-		(start 145.575 77.95)
-		(end 145.575 72.075)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "/BOOT0_SW")
-		(uuid "598b1743-b3a4-446f-87d9-19809373f284")
-	)
-	(segment
-		(start 145.575 72.075)
 		(end 144.3 70.8)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/BOOT0_SW")
-		(uuid "f695e5ab-aef7-402f-bea3-344d7eaa4003")
+		(uuid "5e6ad5f4-3107-4f80-8e3b-ca7cf1f27a86")
+	)
+	(segment
+		(start 144.3 70.8)
+		(end 146.25 72.75)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/BOOT0_SW")
+		(uuid "9011d25d-078d-463a-8337-e1886532d48f")
+	)
+	(segment
+		(start 141.495 69.65)
+		(end 142.645 70.8)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "/BOOT0_SW")
+		(uuid "cd20e81f-3a30-4a6b-b7b2-1e48da4546f0")
 	)
 	(segment
 		(start 124.29 113.15)
@@ -12507,16 +12507,16 @@
 		(uuid "0e73c80e-e32a-4874-bf89-907a9e0de67b")
 	)
 	(segment
-		(start 146.8 79.7)
-		(end 147.4 79.1)
+		(start 146.25 78.2)
+		(end 146.25 79.15)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/BOOT0")
-		(uuid "1b8ab0c0-fcc4-4b8b-954b-ddc6ea70e11b")
+		(uuid "1f647518-5156-46c5-8fbd-bb3039d1dd29")
 	)
 	(segment
 		(start 143.1 79.7)
-		(end 146.8 79.7)
+		(end 145.7 79.7)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/BOOT0")
@@ -12531,12 +12531,12 @@
 		(uuid "30af230f-9b97-4821-b444-8ed3a68f176a")
 	)
 	(segment
-		(start 147.4 79.1)
-		(end 147.4 77.95)
+		(start 146.25 79.15)
+		(end 145.7 79.7)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "/BOOT0")
-		(uuid "61505f33-17c1-45dc-8dcc-64cd938e469f")
+		(uuid "6a54c1e2-738c-4d3d-8148-b36973723577")
 	)
 	(embedded_fonts no)
 )

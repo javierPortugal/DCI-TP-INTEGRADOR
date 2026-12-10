@@ -576,7 +576,7 @@
 		(descr "Inductor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf)")
 		(tags "inductor")
 		(property "Reference" "FB1"
-			(at 2.3125 0.6 180)
+			(at 2.7125 0 180)
 			(layer "F.SilkS")
 			(uuid "0bdda87a-19bd-43b9-8d63-14e66f977e8c")
 			(effects
@@ -735,7 +735,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C13"
-			(at -1.77 -0.7 180)
+			(at -1.92 -0.5 180)
 			(layer "F.SilkS")
 			(uuid "02dfc762-8705-4f95-a87c-ba01ff6608ef")
 			(effects
@@ -2929,7 +2929,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C11"
-			(at -0.9 1.9 0)
+			(at 0.1 -1.9 0)
 			(layer "F.SilkS")
 			(uuid "d15ca4dc-3b61-4826-b332-33c516e8e8c8")
 			(effects
@@ -3088,7 +3088,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
-			(at 0.47 -1.45 180)
+			(at 1.1625 -0.9425 180)
 			(layer "F.SilkS")
 			(uuid "fe10dc77-66a5-4e8b-8858-f0e538234bd7")
 			(effects
@@ -4207,7 +4207,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C10"
-			(at 0.52 -1.9 180)
+			(at -0.08 -2.2 180)
 			(layer "F.SilkS")
 			(uuid "9eb329df-4815-4724-a777-f0f4e9cd4b81")
 			(effects
@@ -5111,7 +5111,7 @@
 		(descr "module CMS SOT223 4 pins")
 		(tags "CMS SOT")
 		(property "Reference" "U1"
-			(at 5.35 2.8 180)
+			(at 0.95 4.6 180)
 			(layer "F.SilkS")
 			(uuid "b72a6b4a-4032-46e5-9663-5229847d4e91")
 			(effects
@@ -8091,7 +8091,7 @@
 		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C9"
-			(at 2.27 0 0)
+			(at 2.5 -0.25 0)
 			(layer "F.SilkS")
 			(uuid "d59d395a-bc86-4a09-857e-4e2ad5d460e3")
 			(effects
@@ -8250,7 +8250,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C3"
-			(at -0.725 -1.5 0)
+			(at -2.725 -0.5 0)
 			(layer "F.SilkS")
 			(uuid "4d7fb433-5e54-4d45-b8fc-a562fded6639")
 			(effects
@@ -10155,6 +10155,188 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "ee5a73ec-5d3d-4fcc-ae67-df825ffae93f")
+	)
+	(gr_text "Pin 0"
+		(at 121.1 120.3 0)
+		(layer "F.SilkS")
+		(uuid "38518467-7c3d-4b2b-b182-fbe07ce704cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Pin 0"
+		(at 157 66 0)
+		(layer "F.SilkS")
+		(uuid "b7cf8668-82e3-4eb7-8e93-c186a5b0490a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Pin 15\n"
+		(at 157 105.2 0)
+		(layer "F.SilkS")
+		(uuid "d54392ad-9896-40ff-b39f-7ac299cb900c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Pin 15\n"
+		(at 164.7 123.2 0)
+		(layer "F.SilkS")
+		(uuid "3ba0fa06-3bec-4f65-87cc-88659f6f9033")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Jumper\nSWDIO - SWCLK"
+		(at 82.7 96.4 0)
+		(layer "F.SilkS")
+		(uuid "6ceaa021-c6bc-4f6b-9454-513c02291560")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Jumper\nUSB_D-\nUSB_D+\n\n"
+		(at 82.8 114.2 0)
+		(layer "F.SilkS")
+		(uuid "33aeb17e-e94d-48ff-b02e-d2a096f8e60c")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Jumper\nI2C2_SDA\nI2C2_SCL\n"
+		(at 83.1 86.5 0)
+		(layer "F.SilkS")
+		(uuid "0a6bd46a-7de5-480c-a162-04733301f1c5")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "Jumper\nUSART1_RX\nUSART1_TX"
+		(at 83.2 75.1 0)
+		(layer "F.SilkS")
+		(uuid "57bbc2b5-4323-430c-8775-d33da37f9bba")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SWDIO - SWCLK"
+		(at 114.5 106.4 0)
+		(layer "F.SilkS")
+		(uuid "531a44ae-43ed-4212-accf-327bff300e7e")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "USART1"
+		(at 117.1 76.1 0)
+		(layer "F.SilkS")
+		(uuid "3b95424a-74d1-4589-af93-4718773c8d3a")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "I2C2"
+		(at 122.2 93 0)
+		(layer "F.SilkS")
+		(uuid "c7a9a9e0-d76b-409c-9d26-42118eac9109")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PORT B"
+		(at 161.3 61.3 0)
+		(layer "F.SilkS")
+		(uuid "eab0f56e-9819-4645-964d-5297ed4a3940")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "PORT A"
+		(at 164.6 118 0)
+		(layer "F.SilkS")
+		(uuid "a6b3af17-9b46-4049-92ad-c1e7da1f0718")
+		(effects
+			(font
+				(size 2 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SMT32 Development Board  SMT32F103C8T"
+		(at 101.3 60.2 0)
+		(layer "F.SilkS")
+		(uuid "14828d17-5759-42a5-be44-ea815277a92b")
+		(effects
+			(font
+				(size 3 1.5)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
 	)
 	(point
 		(at 85 57.5)

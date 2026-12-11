@@ -31,5 +31,5 @@ Las imágenes de la propuesta de proyecto son:
 
 
 
-<img width="1032" height="607" alt="image" src="https://github.com/user-attachments/assets/cf068dfa-4737-4662-99ba-b9076f334095" />
+<img width="1032" height="607" alt="image" src="pcb_img.png" />
 

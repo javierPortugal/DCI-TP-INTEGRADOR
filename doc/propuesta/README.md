@@ -1,13 +1,6 @@
-## Propuesta
+## Propuesta 13
 
-En este directorio debe ir OBLIGATORIAMENTE la información que se presentó al momento de acordar la propuesta de TP con el docente. Es decir:
 
-* Fotos e imágenes de las placas de ambos lados si es una réplica.
-* Fotos e imágenes de los prototipos cableados o pruebas si es un trabajo de tesis.
-* Urls o info de origen.
-* Circuito esquemático de referencia (si es una réplica) o borrador si es un trabajo de tesis.
-* Resumen de la función u objetivo del circuito si es un trabajo de tesis.
-* Cualquier otra nota que se haya usado para definir el TP en el formulario de propuesta.
 
 
 
@@ -27,7 +20,17 @@ la tarjeta de desarrollo.
 
 Por lo tanto el proyecto es una replica modificada con mis necesidades de uso.
 
-Las imágenes de la propuesta de proyecto son:
+Los acuerdos con el profesor son los siguientes indicados en la plantilla de trabajo de Excel.
+
+"Se pre-aprueba la propuesta pero acordando lo siguiente:
+* El diseño ya tiene archivos en KiCad, por lo tanto es importante realizar algunos de los agregados planteados (no es necesario aplicar todos). 
+* Unificar a 0805 para mejorar manufactura a escala prototipo. 
+* Agregar fiduciales.
+* Escribir al autor para pedirle que agregue al repo información de la licencia (una que permita replicarlo y trabajar sobre el mismo).
+* Deberá agregar en el esquemático a todos lo componentes (menos resitores y capacitores) información de catálogo (por ejemplo Digikey)
+* Deberá agregar al repo todas las hojas de datos de los componentes, menos resistores y capacitores, y poner el enlace relativo en un campo del esquemático."
+
+Las imágenes de la idea original de proyecto son:
 
 
 ![image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png)

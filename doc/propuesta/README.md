@@ -31,5 +31,5 @@ Las imágenes de la propuesta de proyecto son:
 
 
 
-<img width="1032" height="607" alt="https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/master/pcb_img.png" />
+<img width="1032" height="607" alt="https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/master/pcb_img.png" >
 

@@ -32,5 +32,6 @@ Las imágenes de la propuesta de proyecto son:
 
 ![image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png)
 
-<img width="1032" height="607" alt="https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png" >
+![image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/3bc8b18ba27768cb8dcd5e812d9a9ca8b8106ff8/doc/propuesta/sch_img.png)
 
+![image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/3bc8b18ba27768cb8dcd5e812d9a9ca8b8106ff8/stm32DevBoarF103.png)

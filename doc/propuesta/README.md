@@ -30,7 +30,7 @@ Por lo tanto el proyecto es una replica modificada con mis necesidades de uso.
 Las imágenes de la propuesta de proyecto son:
 
 
-![image alt]("https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png")
+![image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png)
 
 <img width="1032" height="607" alt="https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb_img.png" >
 

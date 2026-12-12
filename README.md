@@ -18,7 +18,7 @@ MIT License
 
 
 
-
+\-------------------------------------------------
 
 
 
@@ -26,21 +26,9 @@ Estructura del TP FINAL
 
 Se propone y se pide utilizar la siguiente estructura.
 
-doc: Toda la información sobre el circuito, principalmente de autoría o procesamiento propio. Por ejemplo:
 
-Notas de ingeniería propias.
 
-Notas de aplicación propias.
 
-Estudios previos, estado del arte, resumen de las investigaciones.
-
-Notas con cálculos.
-
-Dibujos adicionales.
-
-Fotos de los prototipos.
-
-Presupuestos, cotizaciones.
 
 info: Toda la iformación recolectada, principalmente de terceros, como por ejemplo:
 

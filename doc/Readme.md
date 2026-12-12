@@ -15,7 +15,7 @@ Notas:<br>
 
 
 
-!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/4c97905e50c1541c693d1b0b103a8431cea8fa84/doc/3D.png)
+!\[image alt]("https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/4c97905e50c1541c693d1b0b103a8431cea8fa84/doc/3D.png")
 
 
 

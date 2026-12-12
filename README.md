@@ -18,42 +18,5 @@ MIT License
 
 
 
-\-------------------------------------------------
 
-
-
-Estructura del TP FINAL
-
-Se propone y se pide utilizar la siguiente estructura.
-
-
-
-
-
-info: Toda la iformación recolectada, principalmente de terceros, como por ejemplo:
-
-Hojas de datos.
-
-Notas de aplicación.
-
-Info de productos comerciales.
-
-Info en internet.
-
-pcb: Archivos de diseño esquemático y pcb.
-
-Dependiendo la magnitud del proyecto, tendremos más o menos información en estos directorios.
-Revisar los README.md en cada directorio para conocer las pautas de cada uno para este TP.
-
-NOTA: El alumno puede y debe borrar de este archivo todo lo que considere necesario, por ejemplo las aclaraciones del docente y esta misma nota.
-
-Obligatorios para el TP Final
-
-doc/propuesta/README.md (con textos y links, formato markdown, a imágenes que deben estar en el mismo repo. Las imágenes son las que se piden en las pautas de TP).
-
-info/\*.pdf (Se piden solo las hojas de datos de los componentes relevantes como circuitos integrados, conectores particulares, módulos, etc. No es necesario poner hojas de pasivos, discretos comunes, conectores estándar.)
-
-pcb/\* (Acá va el proyecto KiCad, modelos 3D, bibliotecas particulares y archivos generados como BOM, gerbers, etc.). EVITE subir al git archivos temporales de KiCad. Se recomienda usar un .gitignore adecuado.
-
-El alumnos es libre de agregar otras cosas, pero siempre tenga en cuenta que el repositorio es público. Evitar colocar información personal o documentación confidencial.
 

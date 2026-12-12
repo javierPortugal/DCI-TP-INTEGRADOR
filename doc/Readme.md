@@ -19,3 +19,25 @@ Las imágenes de mi proyecto son las siguientes:
 
 !\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/e43135ec5d19213d85d70dd28e7e42b5635f910a/sch.png)
 
+
+
+\### Imágenes del proyecto:
+
+
+
+\*\*Vista 3D\*\*
+
+!\[Vista 3D](3D.png)
+
+
+
+\*\*Ruteo (PCB)\*\*
+
+!\[Ruteo PCB](routing.png)
+
+
+
+\*\*Esquemático\*\*
+
+!\[Esquemático](sch.png)
+

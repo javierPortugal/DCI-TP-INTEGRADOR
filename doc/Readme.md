@@ -13,5 +13,9 @@ Las imágenes de mi proyecto son las siguientes:
 
 
 
-!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/69dabfeed35cc9b2b5bc4e4ea8f67cc424bcd9fc/pcb\_img.png)
+!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/fea3dd991af9beda1c1c34ebb8c24593141daa57/doc/3D.png)
+
+!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/fea3dd991af9beda1c1c34ebb8c24593141daa57/doc/routing.png)
+
+!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/fea3dd991af9beda1c1c34ebb8c24593141daa57/doc/sch.png)
 

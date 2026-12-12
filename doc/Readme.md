@@ -9,18 +9,6 @@ Notas:<br>
 
 
 
-Las imágenes de mi proyecto son las siguientes:
-
-
-
-!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/e43135ec5d19213d85d70dd28e7e42b5635f910a/3D.png)
-
-!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/e43135ec5d19213d85d70dd28e7e42b5635f910a/routing.png)
-
-!\[image alt](https://github.com/javierPortugal/DCI-TP-INTEGRADOR/blob/e43135ec5d19213d85d70dd28e7e42b5635f910a/sch.png)
-
-
-
 \### Imágenes del proyecto:
 
 

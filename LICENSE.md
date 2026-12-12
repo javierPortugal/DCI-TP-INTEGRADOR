@@ -3,6 +3,10 @@ LICENSE
 MIT License
 
 Copyright (c) 2026 Javier Portugal
+For the changes made to original idea.
+
+Original Idea License: "https://github.com/devnithw/stm32-devboard/blob/main/LICENSE"
+
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
